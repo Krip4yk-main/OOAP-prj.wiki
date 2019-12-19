@@ -11,7 +11,12 @@
 
 Всі дані та зображення надані компанією "ТопБуд". Як розробник сайту, я веду подальшу підтримку та відповідальність за наповнення сайту контентом (наданим компанією).
 
-Архітектура: SPA
+Архітектура > SPA
 SOLID compliant
-Сайт знаходиться на хостингу FreeHost > https://topbud.lviv.ua
-
+Storage > FileZilla
+Resiliency model > -
+Security model > HTTPS
+Hosted Service > freehost
+Telemetry > -
+Monitoring > Google Analytics services
+Demo > https://topbud.lviv.ua
