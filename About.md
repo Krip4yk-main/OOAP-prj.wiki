@@ -13,10 +13,10 @@
 
 Архітектура > SPA <br>
 SOLID compliant <br>
-Storage > FileZilla <br>
-Resiliency model > - <br>
+Storage > Не використовується <br>
+Resiliency model > Не використовується <br>
 Security model > HTTPS <br>
-Hosted Service > freehost <br>
-Telemetry > - <br>
+Hosted Service > freehost, filezilla <br>
+Telemetry > Не використовується <br>
 Monitoring > Google Analytics services <br>
 Demo > https://topbud.lviv.ua <br>
