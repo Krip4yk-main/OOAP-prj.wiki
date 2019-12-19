@@ -12,11 +12,11 @@
 Всі дані та зображення надані компанією "ТопБуд". Як розробник сайту, я веду подальшу підтримку та відповідальність за наповнення сайту контентом (наданим компанією).
 
 Архітектура > SPA <br>
-SOLID compliant
-Storage > FileZilla
-Resiliency model > -
-Security model > HTTPS
-Hosted Service > freehost
-Telemetry > -
-Monitoring > Google Analytics services
-Demo > https://topbud.lviv.ua
+SOLID compliant <br>
+Storage > FileZilla <br>
+Resiliency model > - <br>
+Security model > HTTPS <br>
+Hosted Service > freehost <br>
+Telemetry > - <br>
+Monitoring > Google Analytics services <br>
+Demo > https://topbud.lviv.ua <br>
